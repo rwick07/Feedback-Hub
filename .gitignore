@@ -1,0 +1,14 @@
+# NetBeans
+/nbproject/private/
+
+# Compiled Java files
+/build/
+/dist/
+*.class
+
+# IDE files
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
